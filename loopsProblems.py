@@ -57,6 +57,7 @@
 #     print(b)
 
 
-ctryInfo = [['NGP','PUNE'],['NASHIK','JALGAOn']]
-for i in ctryInfo:
-    print(i)
+# ctryInfo = [['NGP','PUNE'],['NASHIK','JALGAOn']]
+# for i in ctryInfo:
+#     print(i)
+

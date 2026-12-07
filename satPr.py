@@ -223,12 +223,16 @@
 #---------------------------------------
 
 st1 = {"A":85,"B":91,"C":21,"D":46}
-maxx = 0
+str2 = {"name ":"Harshal"}
+p = {**st1, **str2}
+print(p)
 
-for keys,values in st1.items():
-    if values > maxx:
-        maxx = values
-print(keys,":",maxx)
+# maxx = 0
+
+# for keys,values in st1.items():
+#     if values > maxx:
+#         maxx = values
+# print(keys,":",maxx)
     
 
 
